@@ -4,6 +4,8 @@ Aplicación web para reportar fallas de computadores, cámaras o cuentas y segui
 
 ![Entrada de la aplicación](docs/capturas/entrada.png)
 
+**Página publicada:** https://mesa-ayuda-gustavo.web.app
+
 ## Pruébala sin registrarte
 
 En la entrada, elige **Usuario** o **Técnico** en "Pruébala como invitado". Usa datos inventados que se borran al cerrar la pestaña.
@@ -88,3 +90,4 @@ where id = (select id from auth.users where email = 'correo@ejemplo.com');
 - `npm run build`: revisa los tipos y crea la versión final en `dist`.
 - `npm run lint`: revisa el código.
 - `npm run preview`: abre la versión final en tu computador.
+- `npx firebase-tools deploy --only hosting`: publica la versión de `dist`.
